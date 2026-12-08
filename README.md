@@ -15,15 +15,11 @@
 
 ---
 
-## About me
+## 👋 About me
 
-I'm a software engineer at **Plai**, a US-based multi-platform ad SaaS used by thousands of people, where I work across the frontend, backend and integrations with Google, YouTube, Meta and TikTok. I've been shipping production code since 2021, and I've mentored junior developers on two teams.
+I'm a software engineer at **Plai**, a US-based multi-platform ad SaaS used by thousands of people, where I work across the frontend, backend and integrations with Google, YouTube, Meta and TikTok. I've been shipping production code since 2021 and have mentored junior developers on two teams.
 
-- Currently building a school management platform end to end
-- Lately I've been adding AI features to products with the OpenAI API and LLMs
-- Open to remote roles and relocation (Europe, UK, Ireland, Canada, Australia, USA)
-
-## Tech stack
+## 🔧 Tech I work with
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,html,css&perline=8" alt="Frontend"/>
@@ -59,7 +55,22 @@ Stripe · WebRTC · Socket.io
 ### Testing
 Jest · Playwright
 
-## Things I've built
+## 🚀 What I build
+
+- SaaS platforms with third-party API integrations (Google, YouTube, Meta, TikTok)
+- Real-time web and mobile apps (livestreaming, WebRTC, Socket.io)
+- AI-powered features using the OpenAI API and LLMs
+- End-to-end business systems: logistics tracking, school management, admin dashboards
+- Dashboards for IoT devices like face-recognition and fingerprint attendance systems
+
+## 📚 Current focus
+
+- Building a full school management platform end to end
+- Adding AI features to full-stack apps with LLMs
+- Writing backend services in Python and FastAPI
+- Open to remote roles and relocation (Europe, UK, Ireland, Canada, Australia, USA)
+
+## 🛠️ Projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -70,7 +81,7 @@ Jest · Playwright
 | **Godiggo** | Complete company website, built solo | [godiggo.com](https://godiggo.com) |
 | **School management platform** | End-to-end system, in progress | Next.js, Supabase |
 
-## GitHub stats
+## 📊 GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ibadakbar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
@@ -84,3 +95,9 @@ Jest · Playwright
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ibadakbar&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
 </p>
+
+## 🤝 Let's connect
+
+- 🌐 Portfolio: [ibadakbar.netlify.app](https://ibadakbar.netlify.app)
+- 💼 LinkedIn: [linkedin.com/in/ibad-akbar](https://www.linkedin.com/in/ibad-akbar/)
+- 📧 Email: [ibad_2000@hotmail.com](mailto:ibad_2000@hotmail.com)
