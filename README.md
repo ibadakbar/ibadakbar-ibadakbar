@@ -35,11 +35,29 @@ I'm a software engineer at **Plai**, a US-based multi-platform ad SaaS used by t
   <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,jest,vercel,netlify,linux&perline=8" alt="Cloud and tooling"/>
 </p>
 
-**Mobile:** React Native, Expo
-**Cloud (AWS):** EC2, S3, Lambda, CloudFront, RDS, IAM, CloudWatch
-**AI and automation:** OpenAI API, LLM integration, AI-powered features, prompt engineering
-**Payments and real-time:** Stripe, WebRTC, Socket.io, webhooks
-**Testing:** Jest, Playwright
+### Frontend
+React · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux · Ant Design
+
+### Backend
+Node.js · Express · REST APIs · Webhooks · Socket.io · RBAC
+
+### Mobile
+React Native · Expo
+
+### Databases
+PostgreSQL · Supabase · MySQL · MongoDB · Firebase · Redis
+
+### Cloud / DevOps
+AWS (EC2 · S3 · Lambda · CloudFront · RDS · IAM · CloudWatch) · Docker · GitHub Actions · CI/CD · Vercel · Netlify · Linux
+
+### AI / Automation
+OpenAI API · LLM Integration · AI-powered Features · Prompt Engineering
+
+### Payments & Real-time
+Stripe · WebRTC · Socket.io
+
+### Testing
+Jest · Playwright
 
 ## Things I've built
 
