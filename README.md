@@ -66,7 +66,13 @@ Jest · Playwright
 ## 📚 Current focus
 
 - Building a full school management platform end to end
-- Adding AI features to full-stack apps with LLMs
+- Adding AI features to full-stack apps with LLMs:
+  - RAG pipelines that answer questions from a product's own data (embeddings + vector search with pgvector or Pinecone)
+  - Chatbots and assistants built on the OpenAI API, with streaming responses in Next.js
+  - Function calling and tool use, so the model can trigger real actions in the app
+  - Structured outputs (JSON) for reliable AI data extraction and automation
+  - Prompt engineering, evaluation and cost control for production AI features
+  - Running local models with Ollama for private, self-hosted use cases
 - Writing backend services in Python and FastAPI
 - Open to remote roles and relocation (Europe, UK, Ireland, Canada, Australia, USA)
 
