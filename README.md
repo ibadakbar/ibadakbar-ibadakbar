@@ -29,7 +29,7 @@ I'm a software engineer at **Plai**, a US-based multi-platform ad SaaS used by t
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,html,css&perline=8" alt="Frontend"/>
 </p>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mongodb,mysql,redis,firebase&perline=8" alt="Backend and databases"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,supabase,postgres,mongodb,mysql,redis,firebase&perline=10" alt="Backend and databases"/>
 </p>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,jest,vercel,netlify,linux&perline=8" alt="Cloud and tooling"/>
@@ -39,7 +39,7 @@ I'm a software engineer at **Plai**, a US-based multi-platform ad SaaS used by t
 React · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux · Ant Design
 
 ### Backend
-Node.js · Express · REST APIs · Webhooks · Socket.io · RBAC
+Node.js · Express · Python · FastAPI · REST APIs · Webhooks · Socket.io · RBAC
 
 ### Mobile
 React Native · Expo
