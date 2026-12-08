@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://ibadakbar.netlify.app"><img src="https://img.shields.io/badge/Portfolio-ibadakbar.netlify.app-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/ibad-akbar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ibad_2000@hotmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -46,7 +46,7 @@ I'm a software engineer at **Plai**, a US-based multi-platform ad SaaS used by t
 | Project | What it is | Stack |
 |---|---|---|
 | **Plai** | Multi-platform ad SaaS with Google, YouTube, Meta and TikTok integrations | Next.js, Node.js, Firebase, AWS |
-| **Loop** | Livestreaming app for web and mobile | React Native, Expo, Next.js, Supabase, WebRTC, Socket.io |
+| **[Loop](https://looptv.studio/watch)** | Livestreaming app for web and mobile | React Native, Expo, Next.js, Supabase, WebRTC, Socket.io |
 | **TRKR** | Product, order, logistics and shipment tracking system | React, Ant Design |
 | **Alzheimers Nexus** | Full-stack platform I owned from design to deployment | Full stack |
 | **Godiggo** | Complete company website, built solo | [godiggo.com](https://godiggo.com) |
